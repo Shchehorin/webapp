@@ -7,7 +7,7 @@
 У корені проєкту виконайте:
 
 ```sh
-python3 -m http.server 8765
+cd public && python3 -m http.server 8765
 ```
 
 Потім відкрийте http://localhost:8765.
