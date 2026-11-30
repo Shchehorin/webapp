@@ -3,156 +3,169 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f4f4ef" />
-    <meta name="description" content="Розробка інтернет-магазинів, сайтів і вебзастосунків для бізнесу." />
+    <meta name="theme-color" content="#0a0c0b" />
+    <meta name="description" content="Розробляю інтернет-магазини, сайти та вебзастосунки для бізнесу." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Shchehorin — веброзробка для бізнесу" />
-    <meta property="og:description" content="Інтернет-магазини, сайти та вебзастосунки — від першого начерку до впевненого запуску." />
+    <meta property="og:title" content="shchehorin — веб-розробка" />
+    <meta property="og:description" content="Інтернет-магазини, сайти та вебзастосунки — від ідеї до запуску." />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <title>Shchehorin — веброзробка для бізнесу</title>
+    <title>shchehorin — веб-розробка</title>
     <link rel="stylesheet" href="styles.css" />
     <script src="app.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Shchehorin — на початок">
-        <span class="wordmark-mark" aria-hidden="true">s.</span>
-        <span>SHCHEHORIN<span class="wordmark-period">/</span></span>
+      <a class="brand" href="#top" aria-label="shchehorin — на початок">
+        <span class="brand-prompt">~/</span>shchehorin<span class="cursor" aria-hidden="true"></span>
       </a>
       <button class="menu-toggle" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-nav">
         <span></span><span></span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Основна навігація">
-        <a href="#services">Послуги</a>
-        <a href="#approach">Підхід</a>
-        <a class="nav-contact" href="#contact">Контакт <span aria-hidden="true">↗</span></a>
+        <a href="#services"><i>01</i> послуги</a>
+        <a href="#principles"><i>02</i> принципи</a>
+        <a href="#process"><i>03</i> процес</a>
+        <a class="nav-cta" href="#contact">зв’язатись</a>
       </nav>
     </header>
 
     <main id="top">
-      <section class="hero page-width">
+      <section class="hero wrap">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> Незалежний веброзробник</div>
-          <h1>Створюю цифрові продукти, <span class="headline-accent">що рухають бізнес.</span></h1>
-          <p class="hero-description">Інтернет-магазини, сайти та вебзастосунки — від першого начерку до впевненого запуску.</p>
-          <div class="hero-actions">
-            <a class="button button-dark" href="#contact">Обговорити проєкт <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#services">Що я роблю <span aria-hidden="true">↓</span></a>
+          <p class="status"><span class="status-dot"></span> відкритий до нових проєктів</p>
+          <h1>Будую сайти, магазини та&nbsp;вебзастосунки, <span class="neon">що працюють.</span></h1>
+          <p class="lead">Студія розробки в одній особі: від ідеї та дизайну до запуску й підтримки. Без посередників і зайвих процесів.</p>
+          <div class="actions">
+            <a class="btn btn-neon" href="#contact">Обговорити проєкт <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#services">Що я роблю</a>
           </div>
-          <div class="hero-footnote"><span class="status-pulse"></span> Від задачі — до продукту, яким зручно користуватись</div>
         </div>
 
-        <div class="hero-art" aria-label="Ілюстрація вебзастосунку інтернет-магазину">
-          <div class="art-orbit orbit-one"></div>
-          <div class="art-orbit orbit-two"></div>
-          <div class="art-stamp"><span>WEB<br />MADE<br />USEFUL</span><span class="stamp-arrow">↗</span></div>
-          <div class="browser-card">
-            <div class="browser-top">
-              <span class="browser-dots"><i></i><i></i><i></i></span>
-              <span class="browser-address">your-store.com</span>
-              <span class="browser-menu">···</span>
-            </div>
-            <div class="shop-preview">
-              <div class="shop-nav"><span class="shop-logo">FORMA<span>.</span></span><span>КОЛЕКЦІЯ&nbsp;&nbsp; ПРО НАС</span><span class="bag-icon">01</span></div>
-              <div class="shop-content">
-                <div class="shop-copy">
-                  <span class="shop-label">КОЛЕКЦІЯ 01 / 2025</span>
-                  <strong>Речі, що<br />залишаються.</strong>
-                  <span class="shop-cta">ДО КОЛЕКЦІЇ <span>↗</span></span>
-                </div>
-                <div class="shop-object"><div class="object-shadow"></div><div class="object-vase"><span></span></div></div>
-              </div>
-              <div class="shop-bottom"><span>01 — 04</span><span>ЗРОБЛЕНО З УВАГОЮ ДО ДЕТАЛЕЙ</span><span>← &nbsp; →</span></div>
-            </div>
+        <div class="terminal" role="img" aria-label="Приклад запуску проєкту в терміналі">
+          <div class="terminal-bar">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="terminal-title">shchehorin — zsh</span>
           </div>
-          <div class="art-note"><span class="note-cross">✳</span><span>Дизайн із сенсом.<br />Код із характером.</span></div>
-          <div class="art-index">01 — 03</div>
+          <div class="terminal-body">
+            <p class="line" style="--i:0"><span class="ps">$</span> new project --type=shop</p>
+            <p class="line dim" style="--i:1">→ аналізуємо задачу…</p>
+            <p class="line" style="--i:2"><span class="ok">✓</span> структура та дизайн</p>
+            <p class="line" style="--i:3"><span class="ok">✓</span> каталог, кошик, оплата</p>
+            <p class="line" style="--i:4"><span class="ok">✓</span> адаптивна верстка</p>
+            <p class="line" style="--i:5"><span class="ok">✓</span> тести та оптимізація</p>
+            <p class="line" style="--i:6"><span class="ps">$</span> deploy --prod</p>
+            <p class="line neon" style="--i:7">● live — ваш бізнес онлайн</p>
+            <p class="line" style="--i:8"><span class="ps">$</span><span class="cursor" aria-hidden="true"></span></p>
+          </div>
         </div>
       </section>
 
-      <div class="ticker" aria-label="Напрями розробки">
-        <div class="ticker-track">
-          <span>ІНТЕРНЕТ-МАГАЗИНИ</span><i>✳</i><span>ВЕБЗАСТОСУНКИ</span><i>✳</i><span>САЙТИ ДЛЯ БІЗНЕСУ</span><i>✳</i><span>ІНТЕРНЕТ-МАГАЗИНИ</span><i>✳</i><span>ВЕБЗАСТОСУНКИ</span><i>✳</i><span>САЙТИ ДЛЯ БІЗНЕСУ</span><i>✳</i>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>інтернет-магазини</span><span>вебзастосунки</span><span>сайти для бізнесу</span><span>адаптивний дизайн</span><span>швидкість</span><span>підтримка</span>
+          <span>інтернет-магазини</span><span>вебзастосунки</span><span>сайти для бізнесу</span><span>адаптивний дизайн</span><span>швидкість</span><span>підтримка</span>
         </div>
       </div>
 
-      <section class="services section-space page-width" id="services">
-        <div class="section-intro">
-          <div class="eyebrow"><span class="eyebrow-line"></span> Чим допоможу</div>
-          <h2>Ідея заслуговує<br />на <span class="serif-accent">сильне втілення.</span></h2>
-        </div>
-        <div class="services-grid">
-          <article class="service-card">
-            <div class="service-top"><span class="service-number">01 / 03</span><span class="service-icon icon-store" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 13h22l-2-8H7l-2 8Z"/><path d="M7 13v14h18V13M5 13c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3M12 27v-7h8v7"/></svg></span></div>
-            <h3>Інтернет-магазини</h3>
-            <p>Зручний шлях від першого перегляду до оформленого замовлення. Каталог, кошик, оплата та інтеграції — в одному цілісному продукті.</p>
-            <span class="service-arrow" aria-hidden="true">↗</span>
+      <section class="section wrap" id="services">
+        <header class="section-head">
+          <p class="tag">// 01 — послуги</p>
+          <h2>Три напрями.<br /><span class="neon">Одна відповідальна людина.</span></h2>
+        </header>
+        <div class="service-list">
+          <article class="service">
+            <span class="service-num">01</span>
+            <div class="service-main">
+              <h3>Інтернет-магазини</h3>
+              <p>Магазин, у якому зручно обирати й купувати. Продумана воронка від каталогу до оплати.</p>
+            </div>
+            <ul class="service-points">
+              <li>каталог і фільтри</li>
+              <li>кошик та оформлення замовлення</li>
+              <li>оплата й доставка</li>
+              <li>інтеграції та облік</li>
+            </ul>
           </article>
-          <article class="service-card service-featured">
-            <div class="service-top"><span class="service-number">02 / 03</span><span class="service-icon icon-app" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="5" y="5" width="22" height="22" rx="3"/><path d="M5 12h22M12 12v15M10 8.5h.01M14 8.5h.01M18 8.5h.01"/></svg></span></div>
-            <h3>Вебзастосунки</h3>
-            <p>Інструменти, що спрощують щоденну роботу: кабінети, внутрішні системи, сервіси та продукти з логікою саме вашого бізнесу.</p>
-            <span class="service-arrow" aria-hidden="true">↗</span>
+          <article class="service">
+            <span class="service-num">02</span>
+            <div class="service-main">
+              <h3>Вебзастосунки</h3>
+              <p>Кабінети, панелі керування та внутрішні сервіси, що автоматизують рутину бізнесу.</p>
+            </div>
+            <ul class="service-points">
+              <li>особисті кабінети</li>
+              <li>адмін-панелі та облік</li>
+              <li>API та інтеграції</li>
+              <li>ролі й доступи</li>
+            </ul>
           </article>
-          <article class="service-card">
-            <div class="service-top"><span class="service-number">03 / 03</span><span class="service-icon icon-web" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="20" rx="3"/><path d="M4 12h24M9 9h.01M13 9h.01M16 17h8M16 21h5M9 17h3v5H9z"/></svg></span></div>
-            <h3>Сайти для бізнесу</h3>
-            <p>Виразна цифрова присутність, яка чітко розповідає про вашу справу, викликає довіру та допомагає залучати клієнтів.</p>
-            <span class="service-arrow" aria-hidden="true">↗</span>
+          <article class="service">
+            <span class="service-num">03</span>
+            <div class="service-main">
+              <h3>Сайти для бізнесу</h3>
+              <p>Швидкі сайти-візитки та лендінги, які викликають довіру й приводять клієнтів.</p>
+            </div>
+            <ul class="service-points">
+              <li>сучасний дизайн</li>
+              <li>адаптивність під усі екрани</li>
+              <li>SEO-основа та швидкість</li>
+              <li>форми та аналітика</li>
+            </ul>
           </article>
         </div>
       </section>
 
-      <section class="approach section-space" id="approach">
-        <div class="page-width approach-layout">
-          <div class="approach-heading">
-            <div class="eyebrow"><span class="eyebrow-line"></span> Як працюю</div>
-            <h2>Чесний процес.<br /><span class="serif-accent">Жодного хаосу.</span></h2>
-            <p>Ви завжди розумієте, що відбувається з проєктом, чому саме так і який наступний крок.</p>
-            <a class="text-link" href="#contact">Обговорити вашу задачу <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="process-list">
-            <article class="process-item">
-              <span class="process-number">01</span>
-              <div><h3>Розбираємось у задачі</h3><p>Цілі, аудиторія, обмеження і що має змінитись після запуску.</p></div>
-              <span class="process-mark">↘</span>
-            </article>
-            <article class="process-item">
-              <span class="process-number">02</span>
-              <div><h3>Продумуємо рішення</h3><p>Структура, сценарії та зрозумілий план роботи — до початку розробки.</p></div>
-              <span class="process-mark">↘</span>
-            </article>
-            <article class="process-item">
-              <span class="process-number">03</span>
-              <div><h3>Дизайн і розробка</h3><p>Адаптивний інтерфейс і надійна реалізація без зайвої складності.</p></div>
-              <span class="process-mark">↘</span>
-            </article>
-            <article class="process-item">
-              <span class="process-number">04</span>
-              <div><h3>Запуск і підтримка</h3><p>Перевіряємо деталі, публікуємо сайт і залишаємося на зв’язку.</p></div>
-              <span class="process-mark">↗</span>
-            </article>
-          </div>
+      <section class="section wrap" id="principles">
+        <header class="section-head">
+          <p class="tag">// 02 — принципи</p>
+          <h2>Просто, швидко, <span class="neon">надійно.</span></h2>
+        </header>
+        <div class="principles">
+          <article class="card">
+            <span class="card-icon">&gt;_</span>
+            <h3>Чистий код</h3>
+            <p>Зрозуміла архітектура без зайвих залежностей — проєкт легко підтримувати й розвивати.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon">⚡</span>
+            <h3>Швидкість</h3>
+            <p>Сайти, що миттєво відкриваються на будь-якому пристрої. Це важливо і для клієнтів, і для пошуку.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon">◎</span>
+            <h3>Прозорість</h3>
+            <p>Чіткі етапи, терміни та вартість. Ви завжди знаєте, на якому етапі проєкт.</p>
+          </article>
         </div>
       </section>
 
-      <section class="contact-section page-width" id="contact">
-        <div class="contact-orb" aria-hidden="true"></div>
-        <div class="contact-content">
-          <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Наступний крок</div>
-          <h2>Є ідея?<br /><span>Зробімо її реальною.</span></h2>
-          <p>Коротко розкажіть, що хочете створити. Почнемо з розмови про задачу — без зобов’язань і складних брифів.</p>
-          <a class="button button-light" href="https://github.com/Shchehorin" target="_blank" rel="noreferrer">Знайти мене на GitHub <span aria-hidden="true">↗</span></a>
+      <section class="section wrap" id="process">
+        <header class="section-head">
+          <p class="tag">// 03 — процес</p>
+          <h2>Від ідеї до запуску <span class="neon">за чотири кроки.</span></h2>
+        </header>
+        <ol class="timeline">
+          <li><span class="step">01</span><div><h3>Розбір задачі</h3><p>Обговорюємо цілі, аудиторію та обмеження. Визначаємо, що саме потрібно побудувати.</p></div></li>
+          <li><span class="step">02</span><div><h3>Прототип і дизайн</h3><p>Структура та візуальна концепція, які ви бачите ще до початку розробки.</p></div></li>
+          <li><span class="step">03</span><div><h3>Розробка</h3><p>Реалізація з регулярними оновленнями, щоб ви бачили прогрес і могли впливати на результат.</p></div></li>
+          <li><span class="step">04</span><div><h3>Запуск і підтримка</h3><p>Публікація, перевірка й подальший супровід, коли проєкт уже працює.</p></div></li>
+        </ol>
+      </section>
+
+      <section class="section wrap" id="contact">
+        <div class="cta">
+          <p class="tag">// 04 — контакт</p>
+          <h2>Є ідея?<br /><span class="neon">Зробімо її реальною.</span></h2>
+          <p class="lead">Коротко опишіть задачу — відповім і запропоную наступні кроки. Без зобов’язань.</p>
+          <a class="btn btn-neon" href="https://github.com/Shchehorin" target="_blank" rel="noreferrer">github.com/Shchehorin <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="contact-aside"><span class="contact-symbol">s.</span><span>РОЗРОБКА<br />З ЛЮДСЬКИМ<br />ПІДХОДОМ</span></div>
       </section>
     </main>
 
-    <footer class="site-footer page-width">
-      <a class="wordmark footer-wordmark" href="#top"><span class="wordmark-mark" aria-hidden="true">s.</span><span>SHCHEHORIN<span class="wordmark-period">/</span></span></a>
-      <span class="footer-caption">Сайти, магазини та вебпродукти</span>
-      <span class="footer-copy">© <span id="current-year"></span> SHCHEHORIN</span>
-      <a class="back-to-top" href="#top" aria-label="На початок сторінки">↑</a>
+    <footer class="site-footer wrap">
+      <span class="brand"><span class="brand-prompt">~/</span>shchehorin</span>
+      <span class="footer-note">© <span id="current-year"></span> · веб-розробка</span>
+      <a class="to-top" href="#top" aria-label="На початок сторінки">↑</a>
     </footer>
   </body>
 </html>
